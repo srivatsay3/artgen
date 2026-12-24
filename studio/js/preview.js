@@ -6,7 +6,7 @@
 import { clamp, fbm, hash, lerp, smooth } from './util.js';
 
 const CHARS = ' .:-=+*xX#%@';
-const BG = [251, 247, 239];
+const BG = [249, 248, 245]; // the website's background (--bg in its global.css)
 const COOL = [[31, 58, 95], [42, 127, 143]];
 const WARM = [[217, 138, 61], [179, 69, 44]];
 const TB = 6, VB = 4, AB = 8;
